@@ -85,12 +85,32 @@ class DistributionTests(unittest.TestCase):
         fields, body = text[4:].split("\n---\n", 1)
         self.assertIn("name: expert-panel-research", fields)
         self.assertIn("license: MIT", fields)
+        self.assertIsNone(re.search(r"^version:", fields, re.M))
+        self.assertIn("metadata:\n  version:", fields)
         match = re.search(r"^description: (.+)$", fields, re.M)
         assert match is not None, "description missing"
         description = match.group(1)
         self.assertLessEqual(len(description), 60)
         self.assertTrue(description.endswith("."))
         self.assertTrue(body.strip())
+
+    def test_adversarial_scenarios_ordered(self):
+        text = (ROOT / "tests" / "adversarial-scenarios.md").read_text(encoding="utf-8")
+        nums = [int(n) for n in re.findall(r"^## A([0-9]+)\b", text, re.M)]
+        self.assertTrue(nums)
+        self.assertEqual(nums, list(range(1, len(nums) + 1)))
+
+    def test_worked_example_matches_template_headings(self):
+        tmpl = (SKILL / "templates" / "decision-record.md").read_text(encoding="utf-8")
+        example = (ROOT / "examples" / "offline-queue" / "decision.md").read_text(encoding="utf-8")
+        required = [
+            h for h in re.findall(r"^(## .+)$", tmpl, re.M)
+            if not h.startswith("## If ")
+        ]
+        example_headings = set(re.findall(r"^(## .+)$", example, re.M))
+        for heading in required:
+            with self.subTest(heading=heading):
+                self.assertIn(heading, example_headings)
 
     def test_no_absolute_home_paths_or_symlinks(self):
         pattern = re.compile(r"/(?:Users|home)/[^/\s]+/|[A-Za-z]:\\Users\\")

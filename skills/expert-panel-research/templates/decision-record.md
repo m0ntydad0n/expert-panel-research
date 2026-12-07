@@ -29,7 +29,7 @@ For each material issue:
 - Evidence/test that could reverse the ruling:
 - Owner decision needed, if any:
 
-## If implementation is requested
+## If implementation is requested (omit otherwise)
 Smallest useful release:
 Non-goals and deferred scope:
 Interfaces, data and operational boundaries:
@@ -44,6 +44,7 @@ Exact reviewed file/revision/hash:
 What changed after review:
 Reviewer verdict and receipt:
 Missing/failed review, if any:
+Review budget status and any revision with no further independent pass (keep code vs prose verdicts distinct):
 Do not transfer acceptance to changed content. A prior substantive assessment may remain useful background, but is not acceptance of the exact current revision.
 
 ## Outcome measurement
@@ -51,7 +52,7 @@ Material corrections and useful alternatives introduced:
 Missed constraints / unsupported claims found:
 Elapsed time, model usage and known cost:
 What was not measured:
-Next smallest decisive test:
+Next decisive tests (one per material unproven claim; note what a pass still leaves unproven):
 
 ## Sources
 Use the existing citation ledger or portable source register; verify IDs/quotes and separately inspect substantive support. Disclose manual checking when automated tooling is unavailable.

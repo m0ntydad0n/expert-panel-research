@@ -46,4 +46,4 @@ The method draws on STORM's question-driven investigation, LLM Council's indepen
 
 ## Status and license
 
-Version 0.1.0 release candidate. MIT: see [LICENSE](LICENSE). No release is implied by this checkout. See [release gates](docs/releasing.md), [security boundaries](SECURITY.md), and [contributing](CONTRIBUTING.md).
+Version 0.1.0 (experimental protocol). MIT: see [LICENSE](LICENSE). See [release gates](docs/releasing.md), [security boundaries](SECURITY.md), and [contributing](CONTRIBUTING.md).

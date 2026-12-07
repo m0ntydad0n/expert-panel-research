@@ -5,6 +5,7 @@ Question to settle:
 User/outcome and requested deliverable:
 Mode: lenses / research panel / counterplan
 One synthesis owner:
+Brief author (holds/advocates a position? yes/no; approved by):
 
 ## Context and boundaries
 Authorized input files, sources and prior-work locators:

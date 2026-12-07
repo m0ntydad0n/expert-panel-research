@@ -1,0 +1,8 @@
+# Expert Panel Research
+
+- docs/agent-guide.md: onboarding and limitations
+- skills/expert-panel-research/SKILL.md: protocol
+- skills/expert-panel-research/templates/panel-brief.md: inputs and authority
+- skills/expert-panel-research/templates/research-notes.md: source/worker records
+- skills/expert-panel-research/templates/decision-record.md: final decision
+- NOTICE.md: design provenance and evidence limits
